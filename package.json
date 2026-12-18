@@ -1,0 +1,29 @@
+{
+  "name": "jukslare-ticket",
+  "version": "1.0.0",
+  "description": "Discord dəstək bileti botu: düymə ilə şəxsi kanal açır. Jukslare tərəfindən hazırlanıb.",
+  "main": "index.js",
+  "author": "Jukslare (https://github.com/Jukslare)",
+  "license": "MIT",
+  "homepage": "https://github.com/Jukslare/jukslare-ticket#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jukslare/jukslare-ticket.git"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "ticket",
+    "support",
+    "jukslare"
+  ],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
